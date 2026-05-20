@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_58bb537309af4ded92d594de9e0c5d58 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@master/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    <h3 align='center'>Dream Team Heatmap (UCity + Shaw Removed)</h3>
+    
+            <div class="folium-map" id="map_58bb537309af4ded92d594de9e0c5d58" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_58bb537309af4ded92d594de9e0c5d58 = L.map(
+                "map_58bb537309af4ded92d594de9e0c5d58",
+                {
+                    center: [38.63, -90.32],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 10,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_2da604230bd268894c3c24a881f6ccaa = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_58bb537309af4ded92d594de9e0c5d58);
+        
+    
+            var heat_map_8143de21b86336040bd7d5abb868af24 = L.heatLayer(
+                [[38.593, -90.229], [38.593, -90.229], [38.706, -90.362], [38.793, -90.349], [38.706, -90.362], [38.65, -90.533], [38.794, -90.515], [38.794, -90.515], [38.794, -90.515], [38.792, -90.279], [38.6, -90.504], [38.748, -90.588], [38.495, -90.376], [38.495, -90.376], [38.706, -90.362], [38.586, -90.285], [38.706, -90.362], [38.706, -90.362], [38.792, -90.279], [38.792, -90.279], [38.593, -90.229], [38.593, -90.229], [38.792, -90.279], [38.551, -90.337], [38.792, -90.279], [38.593, -90.229], [38.748, -90.588], [38.794, -90.515], [38.792, -90.279], [38.792, -90.279], [38.593, -90.229], [38.792, -90.279], [38.793, -90.349], [38.748, -90.588], [38.794, -90.515], [38.792, -90.279], [38.495, -90.376], [38.706, -90.362], [38.793, -90.349], [38.593, -90.229], [38.748, -90.255], [38.586, -90.285], [38.495, -90.376], [38.495, -90.376], [38.593, -90.229], [38.793, -90.349], [38.6, -90.504], [38.792, -90.279], [38.706, -90.362], [38.794, -90.515], [38.6, -90.504], [38.586, -90.285], [38.65, -90.533], [38.586, -90.285], [38.706, -90.362], [38.495, -90.376], [38.65, -90.533], [38.586, -90.285], [38.586, -90.285], [38.793, -90.349], [38.748, -90.255], [38.65, -90.533], [38.792, -90.279], [38.65, -90.533], [38.586, -90.285], [38.586, -90.285], [38.748, -90.588], [38.65, -90.533], [38.706, -90.362], [38.65, -90.533], [38.551, -90.337], [38.706, -90.362], [38.586, -90.285], [38.706, -90.362], [38.586, -90.285], [38.65, -90.533], [38.495, -90.376], [38.793, -90.349], [38.706, -90.362], [38.551, -90.337], [38.706, -90.362], [38.792, -90.279], [38.748, -90.255], [38.792, -90.279], [38.495, -90.376], [38.453, -90.324], [38.706, -90.362], [38.794, -90.515], [38.792, -90.279], [38.792, -90.279], [38.593, -90.229], [38.794, -90.515], [38.551, -90.337], [38.551, -90.337], [38.706, -90.362], [38.586, -90.285], [38.794, -90.515], [38.792, -90.279], [38.792, -90.279], [38.748, -90.588], [38.65, -90.533], [38.792, -90.279], [38.792, -90.279], [38.794, -90.515], [38.794, -90.515], [38.65, -90.533], [38.792, -90.279], [38.706, -90.362], [38.586, -90.285], [38.586, -90.285], [38.748, -90.255], [38.748, -90.255], [38.748, -90.588], [38.593, -90.229], [38.706, -90.362], [38.586, -90.285], [38.586, -90.285], [38.748, -90.255]],
+                {"blur": 18, "maxZoom": 18, "minOpacity": 0.35, "radius": 24}
+            ).addTo(map_58bb537309af4ded92d594de9e0c5d58);
+        
+</script>
+</html>
